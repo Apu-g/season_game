@@ -1,0 +1,16 @@
+# Dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Raw downloads (recreated by tools/fetch_polyhaven.py)
+assets_raw/
+
+# Local tooling
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+test-results/
+playwright-report/

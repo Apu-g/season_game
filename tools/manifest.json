@@ -1,0 +1,9 @@
+{
+  "models": ["fir_tree_01","fir_sapling_medium","fir_sapling","pine_tree_01","pine_sapling_medium",
+             "rock_moss_set_01","rock_moss_set_02","rock_07","fern_02","grass_medium_01",
+             "tree_stump_01","dry_branches_medium_01","pine_roots","wooden_lantern_01"],
+  "textures": ["forest_ground_04","forest_leaves_04",
+               {"query":["cobblestone"]},{"query":["snow"]},{"query":["bark"]}],
+  "hdris": [{"query":["forest","autumn","sunny"]},{"query":["forest","spring","morning"]},
+            {"query":["forest","green","sun"]},{"query":["snow","forest","winter"]}]
+}

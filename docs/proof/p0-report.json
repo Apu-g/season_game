@@ -1,0 +1,38 @@
+{
+  "phase": "P0",
+  "title": "Season Journey",
+  "viewport": {
+    "width": 540,
+    "height": 960
+  },
+  "devicePixelRatio": 1,
+  "canvasCssSize": {
+    "width": 540,
+    "height": 960
+  },
+  "sceneReady": "true",
+  "status": "Renderer live",
+  "stats": {
+    "renderer": "ANGLE (Intel, Mesa Intel(R) Graphics (RPL-S), OpenGL ES 3.2)",
+    "vendor": "Google Inc. (Intel)",
+    "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "drawingBuffer": [
+      540,
+      960
+    ],
+    "pixelRatio": 1,
+    "drawCalls": 0,
+    "triangles": 0,
+    "points": 0,
+    "lines": 0,
+    "geometries": 0,
+    "textures": 0
+  },
+  "checkedAt": "2026-12-17T18:39:02.804Z",
+  "browser": "160.0.8195.19",
+  "url": "http://127.0.0.1:4173",
+  "screenshot": "docs/proof/p0.png",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

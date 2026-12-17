@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#07120f" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="description"
+      content="Season Journey: roll through a season forest and arrive at your Date Tree."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Season Journey</title>
+  </head>
+  <body>
+    <div id="app" class="app" data-phase="P0">
+      <div id="scene" class="scene" role="img" aria-label="Season Journey 3D scene"></div>
+      <div class="scene-shade" aria-hidden="true"></div>
+
+      <header class="boot-header">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+            <path
+              d="M12 21v-9M12 12C12 7 15.5 4 20 4c0 4.5-3 8-8 8ZM12 15c0-3.6-2.6-6.5-7-6.5 0 3.7 2.6 6.5 7 6.5Z"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span>Season Journey</span>
+      </header>
+
+      <main class="boot">
+        <p class="boot-kicker">Phase 0</p>
+        <h1>Scene ready<span class="boot-dot" aria-hidden="true">.</span></h1>
+        <p class="boot-copy">
+          The renderer is awake. Forest, rover and seasons arrive in the next phase.
+        </p>
+        <div class="season-strip" aria-label="Four seasons supported">
+          <span class="season season--spring">Spring</span>
+          <span class="season season--summer">Summer</span>
+          <span class="season season--autumn">Autumn</span>
+          <span class="season season--winter">Winter</span>
+        </div>
+      </main>
+
+      <footer class="boot-footer">
+        <span class="status" id="boot-status" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="boot-status-text">Starting renderer</span>
+        </span>
+        <span class="build-tag">P0 · blank WebGL scene</span>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
