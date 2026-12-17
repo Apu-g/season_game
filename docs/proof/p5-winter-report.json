@@ -1,0 +1,89 @@
+{
+  "phase": "P6",
+  "title": "Season Journey",
+  "viewport": {
+    "width": 540,
+    "height": 960
+  },
+  "canvasCssSize": {
+    "width": 540,
+    "height": 960
+  },
+  "sceneReady": "true",
+  "state": {
+    "date": "2027-12-31",
+    "season": "winter",
+    "mode": "run",
+    "s": 53.21,
+    "progress": 0.292,
+    "collected": 1,
+    "totalPickups": 19,
+    "paused": false,
+    "lookActive": false,
+    "lookYawDeg": 0,
+    "lookPitchDeg": 0,
+    "quality": "low",
+    "qualitySetting": "auto"
+  },
+  "stats": {
+    "renderer": "ANGLE (Intel, Mesa Intel(R) Graphics (RPL-S), OpenGL ES 3.2)",
+    "vendor": "Google Inc. (Intel)",
+    "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "drawingBuffer": [
+      421,
+      748
+    ],
+    "pixelRatio": 0.78,
+    "drawCalls": 58,
+    "triangles": 171836,
+    "points": 139,
+    "lines": 0,
+    "geometries": 41,
+    "textures": 53,
+    "fps": 31.1,
+    "frameMs": 27.8,
+    "quality": "low",
+    "qualitySetting": "auto",
+    "season": "winter",
+    "mode": "run",
+    "s": 53.21,
+    "progress": 0.292,
+    "collected": 1,
+    "totalPickups": 19,
+    "tagsVisible": 0,
+    "world": {
+      "chunks": [
+        1,
+        2,
+        3
+      ],
+      "visibleTrees": 54,
+      "fixedTrees": 15,
+      "grass": 163,
+      "ferns": 33,
+      "flowers": 0,
+      "rocks": 35,
+      "litter": 0,
+      "blobs": 85
+    }
+  },
+  "appMode": "run",
+  "hud": {
+    "date": "Fri, 31 Dec 2027",
+    "sub": "0 reminders · winter",
+    "collected": "1",
+    "biome": "Winter Pines",
+    "progress": "29",
+    "arrivedVisible": false,
+    "treeVisible": false,
+    "visibleTags": []
+  },
+  "checkedAt": "2026-12-17T23:02:45.574Z",
+  "browser": "160.0.8195.19",
+  "url": "http://127.0.0.1:4173/?date=2027-12-31&s=40",
+  "screenshot": "docs/proof/p5-winter.png",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

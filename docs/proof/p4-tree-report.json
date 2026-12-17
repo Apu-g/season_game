@@ -1,0 +1,94 @@
+{
+  "phase": "P6",
+  "title": "Season Journey",
+  "viewport": {
+    "width": 540,
+    "height": 960
+  },
+  "canvasCssSize": {
+    "width": 540,
+    "height": 960
+  },
+  "sceneReady": "true",
+  "state": {
+    "date": "2027-10-15",
+    "season": "autumn",
+    "mode": "dest",
+    "s": 5,
+    "progress": 0,
+    "collected": 0,
+    "totalPickups": 19,
+    "paused": false,
+    "lookActive": false,
+    "lookYawDeg": 0,
+    "lookPitchDeg": 0,
+    "quality": "low",
+    "qualitySetting": "auto"
+  },
+  "stats": {
+    "renderer": "ANGLE (Intel, Mesa Intel(R) Graphics (RPL-S), OpenGL ES 3.2)",
+    "vendor": "Google Inc. (Intel)",
+    "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "drawingBuffer": [
+      421,
+      748
+    ],
+    "pixelRatio": 0.78,
+    "drawCalls": 126,
+    "triangles": 233760,
+    "points": 66,
+    "lines": 4,
+    "geometries": 64,
+    "textures": 51,
+    "fps": 24.3,
+    "frameMs": 41.6,
+    "quality": "low",
+    "qualitySetting": "auto",
+    "season": "autumn",
+    "mode": "dest",
+    "s": 5,
+    "progress": 0,
+    "collected": 0,
+    "totalPickups": 19,
+    "tagsVisible": 4,
+    "world": {
+      "chunks": [
+        0,
+        1,
+        2
+      ],
+      "visibleTrees": 54,
+      "fixedTrees": 15,
+      "grass": 285,
+      "ferns": 88,
+      "flowers": 0,
+      "rocks": 44,
+      "litter": 425,
+      "blobs": 92
+    }
+  },
+  "appMode": "dest",
+  "hud": {
+    "date": "Fri, 15 Oct 2027",
+    "sub": "0 reminders · autumn",
+    "collected": "0",
+    "biome": "Autumn Forest",
+    "progress": "0",
+    "arrivedVisible": true,
+    "treeVisible": true,
+    "visibleTags": [
+      "Reflect & Plan",
+      "Year-End Review",
+      "Gratitude List",
+      "Goals 2028"
+    ]
+  },
+  "checkedAt": "2026-12-17T23:02:41.527Z",
+  "browser": "160.0.8195.19",
+  "url": "http://127.0.0.1:4173/?date=2027-10-15&jump=destination",
+  "screenshot": "docs/proof/p4-tree.png",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

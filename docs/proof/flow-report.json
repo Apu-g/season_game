@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-12-17T23:02:13.135Z",
+  "url": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "default date is 2027-12-31",
+      "pass": true,
+      "detail": "2027-12-31"
+    },
+    {
+      "name": "31 Dec 2027 maps to winter",
+      "pass": true,
+      "detail": "winter"
+    },
+    {
+      "name": "header shows Fri, 31 Dec 2027",
+      "pass": true,
+      "detail": "Fri, 31 Dec 2027"
+    },
+    {
+      "name": "sub shows 0 reminders · winter",
+      "pass": true,
+      "detail": "0 reminders · winter"
+    },
+    {
+      "name": "quick date switches to autumn",
+      "pass": true,
+      "detail": "2027-10-15 autumn"
+    },
+    {
+      "name": "header updates to Fri, 15 Oct 2027",
+      "pass": true,
+      "detail": "Fri, 15 Oct 2027"
+    },
+    {
+      "name": "biome updates to Autumn Forest",
+      "pass": true,
+      "detail": "Autumn Forest"
+    },
+    {
+      "name": "two reminders listed",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "HUD sub shows 2 reminders · autumn",
+      "pass": true,
+      "detail": "2 reminders · autumn"
+    },
+    {
+      "name": "reminder edit saved",
+      "pass": true,
+      "detail": "Call Mom at 6"
+    },
+    {
+      "name": "reminder delete works",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "HUD sub shows 1 reminder · autumn",
+      "pass": true,
+      "detail": "1 reminder · autumn"
+    },
+    {
+      "name": "reload returns to default winter date",
+      "pass": true,
+      "detail": "winter"
+    },
+    {
+      "name": "reminder persists after reload",
+      "pass": true,
+      "detail": "1 reminder · autumn"
+    },
+    {
+      "name": "pause button pauses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pause label becomes Resume",
+      "pass": true,
+      "detail": "Resume"
+    },
+    {
+      "name": "pause button resumes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "skip arrives at destination",
+      "pass": true,
+      "detail": "dest 1"
+    },
+    {
+      "name": "arrived pill visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Date Tree card visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "run card hidden at destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "four hanging tags visible",
+      "pass": true,
+      "detail": "Reflect & Plan | Year-End Review | Gratitude List | Goals 2028"
+    },
+    {
+      "name": "Goals tag uses next year",
+      "pass": true,
+      "detail": "Reflect & Plan | Year-End Review | Gratitude List | Goals 2028"
+    },
+    {
+      "name": "tree card shows 1 reminder",
+      "pass": true,
+      "detail": "1 reminder"
+    },
+    {
+      "name": "Look Around toggles on",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "drag orbits the camera",
+      "pass": true,
+      "detail": "yaw 59.6, pitch -10"
+    },
+    {
+      "name": "yaw clamps within ±110°",
+      "pass": true,
+      "detail": "yaw -110"
+    },
+    {
+      "name": "pitch clamps within -10..35°",
+      "pass": true,
+      "detail": "pitch 35"
+    },
+    {
+      "name": "Look Around toggles off and resets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quality setting switches to high",
+      "pass": true,
+      "detail": "high"
+    },
+    {
+      "name": "Escape closes the sheet",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 31,
+  "failed": 0,
+  "consoleErrors": [],
+  "pageErrors": []
+}

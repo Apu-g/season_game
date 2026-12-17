@@ -1,0 +1,94 @@
+{
+  "phase": "P6",
+  "title": "Season Journey",
+  "viewport": {
+    "width": 540,
+    "height": 960
+  },
+  "canvasCssSize": {
+    "width": 540,
+    "height": 960
+  },
+  "sceneReady": "true",
+  "state": {
+    "date": "2027-12-31",
+    "season": "winter",
+    "mode": "dest",
+    "s": 5,
+    "progress": 0,
+    "collected": 0,
+    "totalPickups": 19,
+    "paused": false,
+    "lookActive": false,
+    "lookYawDeg": 0,
+    "lookPitchDeg": 0,
+    "quality": "low",
+    "qualitySetting": "auto"
+  },
+  "stats": {
+    "renderer": "ANGLE (Intel, Mesa Intel(R) Graphics (RPL-S), OpenGL ES 3.2)",
+    "vendor": "Google Inc. (Intel)",
+    "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "drawingBuffer": [
+      421,
+      748
+    ],
+    "pixelRatio": 0.78,
+    "drawCalls": 121,
+    "triangles": 185690,
+    "points": 120,
+    "lines": 4,
+    "geometries": 56,
+    "textures": 54,
+    "fps": 36,
+    "frameMs": 27.8,
+    "quality": "low",
+    "qualitySetting": "auto",
+    "season": "winter",
+    "mode": "dest",
+    "s": 5,
+    "progress": 0,
+    "collected": 0,
+    "totalPickups": 19,
+    "tagsVisible": 4,
+    "world": {
+      "chunks": [
+        0,
+        1,
+        2
+      ],
+      "visibleTrees": 54,
+      "fixedTrees": 15,
+      "grass": 164,
+      "ferns": 33,
+      "flowers": 0,
+      "rocks": 35,
+      "litter": 0,
+      "blobs": 87
+    }
+  },
+  "appMode": "dest",
+  "hud": {
+    "date": "Fri, 31 Dec 2027",
+    "sub": "0 reminders · winter",
+    "collected": "0",
+    "biome": "Winter Pines",
+    "progress": "0",
+    "arrivedVisible": true,
+    "treeVisible": true,
+    "visibleTags": [
+      "Reflect & Plan",
+      "Year-End Review",
+      "Gratitude List",
+      "Goals 2028"
+    ]
+  },
+  "checkedAt": "2026-12-17T23:02:49.828Z",
+  "browser": "160.0.8195.19",
+  "url": "http://127.0.0.1:4173/?date=2027-12-31&jump=destination",
+  "screenshot": "docs/proof/p5-winter-tree.png",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

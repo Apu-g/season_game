@@ -1,0 +1,89 @@
+{
+  "phase": "P6",
+  "title": "Season Journey",
+  "viewport": {
+    "width": 540,
+    "height": 960
+  },
+  "canvasCssSize": {
+    "width": 540,
+    "height": 960
+  },
+  "sceneReady": "true",
+  "state": {
+    "date": "2028-04-15",
+    "season": "spring",
+    "mode": "run",
+    "s": 53.95,
+    "progress": 0.297,
+    "collected": 2,
+    "totalPickups": 19,
+    "paused": false,
+    "lookActive": false,
+    "lookYawDeg": 0,
+    "lookPitchDeg": 0,
+    "quality": "high",
+    "qualitySetting": "auto"
+  },
+  "stats": {
+    "renderer": "ANGLE (Intel, Mesa Intel(R) Graphics (RPL-S), OpenGL ES 3.2)",
+    "vendor": "Google Inc. (Intel)",
+    "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "drawingBuffer": [
+      540,
+      960
+    ],
+    "pixelRatio": 1,
+    "drawCalls": 83,
+    "triangles": 227045,
+    "points": 89,
+    "lines": 0,
+    "geometries": 48,
+    "textures": 50,
+    "fps": 50.2,
+    "frameMs": 19.91,
+    "quality": "high",
+    "qualitySetting": "auto",
+    "season": "spring",
+    "mode": "run",
+    "s": 53.95,
+    "progress": 0.297,
+    "collected": 2,
+    "totalPickups": 19,
+    "tagsVisible": 0,
+    "world": {
+      "chunks": [
+        1,
+        2,
+        3
+      ],
+      "visibleTrees": 54,
+      "fixedTrees": 15,
+      "grass": 244,
+      "ferns": 48,
+      "flowers": 125,
+      "rocks": 29,
+      "litter": 255,
+      "blobs": 77
+    }
+  },
+  "appMode": "run",
+  "hud": {
+    "date": "Sat, 15 Apr 2028",
+    "sub": "0 reminders · spring",
+    "collected": "2",
+    "biome": "Spring Blossom Forest",
+    "progress": "30",
+    "arrivedVisible": false,
+    "treeVisible": false,
+    "visibleTags": []
+  },
+  "checkedAt": "2026-12-17T23:02:53.970Z",
+  "browser": "160.0.8195.19",
+  "url": "http://127.0.0.1:4173/?date=2028-04-15&s=40",
+  "screenshot": "docs/proof/p5-spring.png",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

@@ -9,13 +9,17 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "typecheck": "tsc --noEmit",
-    "qa:p0": "node tools/qa_p0.mjs"
+    "qa:p0": "node tools/qa_p0.mjs",
+    "qa:run": "node tools/qa.mjs",
+    "qa:flow": "node tools/qa_flow.mjs",
+    "qa:contact": "node tools/qa_contact.mjs"
   },
   "dependencies": {
     "postprocessing": "6.39.6",
     "three": "0.187.0"
   },
   "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
     "@types/three": "0.187.0",
     "playwright": "1.66.0",
     "typescript": "7.0.2",
