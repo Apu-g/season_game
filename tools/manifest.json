@@ -4,6 +4,5 @@
              "tree_stump_01","dry_branches_medium_01","pine_roots","wooden_lantern_01"],
   "textures": ["forest_ground_04","forest_leaves_04",
                {"query":["cobblestone"]},{"query":["snow"]},{"query":["bark"]}],
-  "hdris": [{"query":["forest","autumn","sunny"]},{"query":["forest","spring","morning"]},
-            {"query":["forest","green","sun"]},{"query":["snow","forest","winter"]}]
+  "hdris": ["autumn_forest_01", "mossy_forest", "forest_slope", "snowy_forest_path_01"]
 }

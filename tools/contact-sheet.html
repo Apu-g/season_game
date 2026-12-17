@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <title>Season Journey — asset contact sheet</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #0b1512;
+        color: #eef5f1;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+      #sheet {
+        position: relative;
+        width: 1600px;
+        padding: 18px 18px 10px;
+        box-sizing: border-box;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 22px;
+        font-weight: 700;
+      }
+      p.sub {
+        margin: 0 0 12px;
+        color: #9fb3ab;
+        font-size: 13px;
+      }
+      #grid {
+        position: relative;
+        width: 1564px;
+        height: 1010px;
+      }
+      #gl {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        background: #12201c;
+      }
+      .label {
+        position: absolute;
+        box-sizing: border-box;
+        padding: 6px 8px;
+        font-size: 12px;
+        line-height: 1.25;
+        pointer-events: none;
+      }
+      .label b {
+        display: block;
+        font-size: 13px;
+        color: #7cf5c8;
+      }
+      .label span {
+        color: #b9c9c2;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="sheet">
+      <h1>Season Journey — asset contact sheet</h1>
+      <p class="sub">Every shipped GLB rendered from its optimised file (Meshopt + WebP pipeline). Triangle counts are LOD0 unless marked.</p>
+      <div id="grid">
+        <canvas id="gl"></canvas>
+      </div>
+    </div>
+    <script type="module">
+      import * as THREE from 'three';
+      import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+      import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+      import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+      const COLS = 6;
+      const ROWS = 4;
+      const CELL_W = 1564 / COLS;
+      const CELL_H = 1010 / ROWS;
+
+      const ASSETS = [
+        { name: 'rover', url: '/assets/common/rover.glb', tint: null },
+        { name: 'collectibles', url: '/assets/common/collectibles.glb', tint: null },
+        { name: 'props (tags + lantern)', url: '/assets/common/props.glb', tint: null },
+        { name: 'groundcover', url: '/assets/common/groundcover.glb', tint: null },
+        { name: 'mountains', url: '/assets/common/mountains.glb', tint: null },
+        { name: 'leaf atlas', url: null, tint: null },
+        { name: 'maple_a', url: '/assets/autumn/trees/maple_a.glb', tint: '#e0662a' },
+        { name: 'maple_b', url: '/assets/autumn/trees/maple_b.glb', tint: '#e0662a' },
+        { name: 'maple_c', url: '/assets/autumn/trees/maple_c.glb', tint: '#e0662a' },
+        { name: 'hero_maple', url: '/assets/autumn/trees/hero_maple.glb', tint: '#d23a16' },
+        { name: 'blossom_a', url: '/assets/spring/trees/blossom_a.glb', tint: '#ffc4d8' },
+        { name: 'blossom_b', url: '/assets/spring/trees/blossom_b.glb', tint: '#ffc4d8' },
+        { name: 'fresh_a', url: '/assets/spring/trees/fresh_a.glb', tint: '#84c052' },
+        { name: 'hero_cherry', url: '/assets/spring/trees/hero_cherry.glb', tint: '#ffc4d8' },
+        { name: 'oak_a', url: '/assets/summer/trees/oak_a.glb', tint: '#4f8b34' },
+        { name: 'oak_b', url: '/assets/summer/trees/oak_b.glb', tint: '#4f8b34' },
+        { name: 'pine_a', url: '/assets/summer/trees/pine_a.glb', tint: '#3f683e' },
+        { name: 'hero_oak', url: '/assets/summer/trees/hero_oak.glb', tint: '#4f8b34' },
+        { name: 'fir_a', url: '/assets/winter/trees/fir_a.glb', tint: '#356049' },
+        { name: 'fir_b', url: '/assets/winter/trees/fir_b.glb', tint: '#356049' },
+        { name: 'bare_a', url: '/assets/winter/trees/bare_a.glb', tint: null },
+        { name: 'bare_b', url: '/assets/winter/trees/bare_b.glb', tint: null },
+        { name: 'hero_winter', url: '/assets/winter/trees/hero_winter.glb', tint: null },
+      ];
+
+      const canvas = document.getElementById('gl');
+      const grid = document.getElementById('grid');
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1);
+      renderer.setSize(1564, 1010, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.05;
+      renderer.setClearColor(0x12201c, 1);
+      renderer.setScissorTest(true);
+
+      const scene = new THREE.Scene();
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environmentIntensity = 0.9;
+      scene.add(new THREE.HemisphereLight(0xf2f7ff, 0x3a4a3a, 1.1));
+      const sun = new THREE.DirectionalLight(0xfff2dd, 2.6);
+      sun.position.set(-4, 7, 5);
+      scene.add(sun);
+      const fill = new THREE.DirectionalLight(0xbfd8ff, 0.8);
+      fill.position.set(5, 3, -4);
+      scene.add(fill);
+
+      const camera = new THREE.PerspectiveCamera(34, CELL_W / CELL_H, 0.05, 600);
+      const loader = new GLTFLoader();
+      loader.setMeshoptDecoder(MeshoptDecoder);
+
+      const results = [];
+      const atlas = await new THREE.TextureLoader().loadAsync('/assets/common/leaf_atlas.png');
+      atlas.colorSpace = THREE.SRGBColorSpace;
+
+      function countTriangles(root) {
+        let tris = 0;
+        root.traverse((o) => {
+          if (!o.isMesh) return;
+          const g = o.geometry;
+          tris += (g.index ? g.index.count : g.getAttribute('position').count) / 3;
+        });
+        return Math.round(tris);
+      }
+
+      function addLabel(index, title, sub) {
+        const col = index % COLS;
+        const row = Math.floor(index / COLS);
+        const el = document.createElement('div');
+        el.className = 'label';
+        el.style.left = `${col * CELL_W + 8}px`;
+        el.style.top = `${row * CELL_H + CELL_H - 46}px`;
+        el.style.width = `${CELL_W - 16}px`;
+        el.innerHTML = `<b>${title}</b><span>${sub}</span>`;
+        grid.appendChild(el);
+      }
+
+      function frameObject(root) {
+        const box = new THREE.Box3().setFromObject(root);
+        const size = box.getSize(new THREE.Vector3());
+        const center = box.getCenter(new THREE.Vector3());
+        const radius = Math.max(size.x, size.y, size.z) * 0.5 || 1;
+        const fov = THREE.MathUtils.degToRad(camera.fov);
+        const dist = (radius / Math.sin(fov / 2)) * 1.02;
+        const dir = new THREE.Vector3(0.55, 0.32, 1).normalize();
+        camera.position.copy(center).addScaledVector(dir, dist);
+        camera.near = Math.max(0.01, dist - radius * 4);
+        camera.far = dist + radius * 8;
+        camera.updateProjectionMatrix();
+        camera.lookAt(center);
+      }
+
+      for (let i = 0; i < ASSETS.length; i++) {
+        const item = ASSETS[i];
+        const col = i % COLS;
+        const row = Math.floor(i / COLS);
+        const x = col * CELL_W;
+        const y = 1010 - (row + 1) * CELL_H;
+        renderer.setViewport(x, y, CELL_W, CELL_H);
+        renderer.setScissor(x, y, CELL_W, CELL_H);
+        renderer.clear();
+
+        if (!item.url) {
+          // Leaf atlas preview: draw the atlas image on a quad.
+          const tex = atlas;
+          const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, side: THREE.DoubleSide });
+          const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 1), mat);
+          scene.add(quad);
+          camera.position.set(0, 0, 2.2);
+          camera.lookAt(0, 0, 0);
+          camera.updateProjectionMatrix();
+          renderer.render(scene, camera);
+          scene.remove(quad);
+          addLabel(i, 'leaf_atlas.png', '4×2 greyscale RGBA · 251 KB');
+          results.push({ name: 'leaf_atlas.png', triangles: 0 });
+          continue;
+        }
+
+        try {
+          const gltf = await loader.loadAsync(item.url);
+          const root = gltf.scene;
+          root.traverse((o) => {
+            if (!o.isMesh) return;
+            const mats = Array.isArray(o.material) ? o.material : [o.material];
+            for (const m of mats) {
+              if (!m) continue;
+              if (m.name && m.name.startsWith('Leaf_')) {
+                m.map = atlas;
+                m.alphaTest = 0.4;
+                m.transparent = false;
+                m.side = THREE.DoubleSide;
+                m.color = new THREE.Color(item.tint || '#ffffff');
+                m.roughness = 0.8;
+                m.metalness = 0;
+                m.needsUpdate = true;
+              }
+            }
+          });
+          scene.add(root);
+          frameObject(root);
+          renderer.render(scene, camera);
+          const tris = countTriangles(root);
+          scene.remove(root);
+          addLabel(i, item.name, `${tris.toLocaleString('en-US')} tris`);
+          results.push({ name: item.name, url: item.url, triangles: tris });
+        } catch (error) {
+          addLabel(i, item.name, `FAILED: ${error}`);
+          results.push({ name: item.name, url: item.url, error: String(error) });
+        }
+      }
+
+      window.__CONTACT__ = { results };
+      window.__CONTACT_READY__ = true;
+    </script>
+  </body>
+</html>

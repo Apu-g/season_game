@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-12-17T23:02:33.242Z",
+  "screenshot": "docs/proof/p2-contact-sheet.png",
+  "errors": [],
+  "assets": [
+    {
+      "name": "rover",
+      "url": "/assets/common/rover.glb",
+      "triangles": 6664,
+      "bytes": 62724
+    },
+    {
+      "name": "collectibles",
+      "url": "/assets/common/collectibles.glb",
+      "triangles": 1268,
+      "bytes": 14380
+    },
+    {
+      "name": "props (tags + lantern)",
+      "url": "/assets/common/props.glb",
+      "triangles": 1344,
+      "bytes": 30276
+    },
+    {
+      "name": "groundcover",
+      "url": "/assets/common/groundcover.glb",
+      "triangles": 516,
+      "bytes": 15116
+    },
+    {
+      "name": "mountains",
+      "url": "/assets/common/mountains.glb",
+      "triangles": 1800,
+      "bytes": 52684
+    },
+    {
+      "name": "leaf_atlas.png",
+      "triangles": 0,
+      "bytes": null
+    },
+    {
+      "name": "maple_a",
+      "url": "/assets/autumn/trees/maple_a.glb",
+      "triangles": 6214,
+      "bytes": 121508
+    },
+    {
+      "name": "maple_b",
+      "url": "/assets/autumn/trees/maple_b.glb",
+      "triangles": 7172,
+      "bytes": 139628
+    },
+    {
+      "name": "maple_c",
+      "url": "/assets/autumn/trees/maple_c.glb",
+      "triangles": 4934,
+      "bytes": 99020
+    },
+    {
+      "name": "hero_maple",
+      "url": "/assets/autumn/trees/hero_maple.glb",
+      "triangles": 31620,
+      "bytes": 600016
+    },
+    {
+      "name": "blossom_a",
+      "url": "/assets/spring/trees/blossom_a.glb",
+      "triangles": 6452,
+      "bytes": 125992
+    },
+    {
+      "name": "blossom_b",
+      "url": "/assets/spring/trees/blossom_b.glb",
+      "triangles": 6980,
+      "bytes": 135980
+    },
+    {
+      "name": "fresh_a",
+      "url": "/assets/spring/trees/fresh_a.glb",
+      "triangles": 5758,
+      "bytes": 109944
+    },
+    {
+      "name": "hero_cherry",
+      "url": "/assets/spring/trees/hero_cherry.glb",
+      "triangles": 31280,
+      "bytes": 597236
+    },
+    {
+      "name": "oak_a",
+      "url": "/assets/summer/trees/oak_a.glb",
+      "triangles": 7932,
+      "bytes": 153596
+    },
+    {
+      "name": "oak_b",
+      "url": "/assets/summer/trees/oak_b.glb",
+      "triangles": 6810,
+      "bytes": 132244
+    },
+    {
+      "name": "pine_a",
+      "url": "/assets/summer/trees/pine_a.glb",
+      "triangles": 6556,
+      "bytes": 123128
+    },
+    {
+      "name": "hero_oak",
+      "url": "/assets/summer/trees/hero_oak.glb",
+      "triangles": 38588,
+      "bytes": 738084
+    },
+    {
+      "name": "fir_a",
+      "url": "/assets/winter/trees/fir_a.glb",
+      "triangles": 7726,
+      "bytes": 143964
+    },
+    {
+      "name": "fir_b",
+      "url": "/assets/winter/trees/fir_b.glb",
+      "triangles": 6090,
+      "bytes": 113984
+    },
+    {
+      "name": "bare_a",
+      "url": "/assets/winter/trees/bare_a.glb",
+      "triangles": 1712,
+      "bytes": 26724
+    },
+    {
+      "name": "bare_b",
+      "url": "/assets/winter/trees/bare_b.glb",
+      "triangles": 1690,
+      "bytes": 26516
+    },
+    {
+      "name": "hero_winter",
+      "url": "/assets/winter/trees/hero_winter.glb",
+      "triangles": 7120,
+      "bytes": 101340
+    }
+  ]
+}
